@@ -58,7 +58,10 @@ def send(msg):
     token, chat = os.environ['BOT_TOKEN'], os.environ['CHAT_ID']
     try:
         r = session.post(f'https://api.telegram.org/bot{token}/sendMessage', json={'chat_id':chat,'text':msg[:4000],'link_preview_options':{'is_disabled':True}}, timeout=(8,20))
-        if not r.ok or not r.json().get('ok'): raise RuntimeError('Telegram: invio fallito')
+        if not r.ok or not r.json().get('ok'):
+            desc = r.json().get('description', 'Errore sconosciuto')
+            desc = desc.replace(token, '***').replace(chat, '***')
+            raise RuntimeError(f'Telegram HTTP {r.status_code}: {desc}')
     except requests.RequestException:
         raise RuntimeError('Telegram: errore di connessione') from None
 
