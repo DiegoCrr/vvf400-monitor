@@ -1,0 +1,27 @@
+name: Test connessione VVF
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Diagnostica DNS
+        run: |
+          getent ahosts www.vigilfuoco.it || true
+
+      - name: Test IPv4
+        run: |
+          curl -4 -v -L --connect-timeout 15 --max-time 30 -o /dev/null https://www.vigilfuoco.it/ || true
+
+      - name: Test IPv6
+        run: |
+          curl -6 -v -L --connect-timeout 15 --max-time 30 -o /dev/null https://www.vigilfuoco.it/ || true
+
+      - name: Test portale concorsi
+        run: |
+          curl -4 -v -L --connect-timeout 15 --max-time 30 -o /dev/null https://concorsionline.vigilfuoco.it/ || true
