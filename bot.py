@@ -51,8 +51,16 @@ def parse(html, base, dedicated):
     return result, digest(body) if dedicated else None
 
 def fetch(url, dedicated):
-    r = session.get(url, timeout=(8,20)); r.raise_for_status()
-    return parse(r.content, r.url, dedicated)
+    attempts = 2 if 'vigilfuoco.it' in url else 1
+
+    for attempt in range(attempts):
+        try:
+            r = session.get(url, timeout=(20,40))
+            r.raise_for_status()
+            return parse(r.content, r.url, dedicated)
+        except (requests.Timeout, requests.ConnectionError):
+            if attempt == attempts - 1:
+                raise
 
 def send(msg):
     token, chat = os.environ['BOT_TOKEN'], os.environ['CHAT_ID']
