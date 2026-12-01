@@ -49,9 +49,7 @@
     },
     "CONAPO - notizie": {
       "errors": 0,
-      "items": {
-        "7293f5e080f1a235369292864a482dbed93fde297e14c47d437de4eafdc8c34e": "57aee711ad9632056028179ccf46cea9f80be1b624b783449484cad34b0c348b"
-      },
+      "items": {},
       "page": null,
       "ready": true
     },
@@ -69,7 +67,7 @@
       "ready": true
     },
     "VVF": {
-      "errors": 4,
+      "errors": 5,
       "items": {},
       "page": null,
       "ready": false
