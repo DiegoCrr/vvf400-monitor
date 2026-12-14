@@ -70,7 +70,7 @@
       "ready": true
     },
     "VVF": {
-      "errors": 30,
+      "errors": 31,
       "items": {},
       "page": null,
       "ready": false
@@ -109,5 +109,5 @@
     }
   },
   "started": true,
-  "week": "2026-W50"
+  "week": "2026-W51"
 }
