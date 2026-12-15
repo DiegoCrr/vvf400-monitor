@@ -38,9 +38,7 @@
   "sources": {
     "CONAPO - amministrazione": {
       "errors": 0,
-      "items": {
-        "ab51e79a407d5d7b377dcffa5a405b99335f3aba9fb2c1cfad4871265c01fb40": "6a4c21d66eb4ec5259384919235ca33f948813aa536e881c7ac60ea88acbb107"
-      },
+      "items": {},
       "page": null,
       "ready": true
     },
@@ -70,7 +68,7 @@
       "ready": true
     },
     "VVF": {
-      "errors": 32,
+      "errors": 33,
       "items": {},
       "page": null,
       "ready": false
