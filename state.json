@@ -63,7 +63,7 @@
       "ready": true
     },
     "USB VVF": {
-      "errors": 1,
+      "errors": 0,
       "items": {
         "6e8ae22b82a9285a65128795423468edb634d7012973678956dbb7fe5bba6b75": "c26d91c3fa47615a642372183fe78e0d018f00b8291ca335067abdce3d9043e4",
         "837df9c4fbdc70cdf163324d404dd2bfdc285c82eccb43ba68bc62b3627bcc91": "c9c2ae56656495d9d5688aa07ddc906be780cf7d88a8d121281221f09d333f10",
@@ -76,7 +76,7 @@
       "ready": true
     },
     "VVF": {
-      "errors": 41,
+      "errors": 42,
       "items": {},
       "page": null,
       "ready": false
