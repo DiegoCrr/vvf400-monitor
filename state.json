@@ -64,13 +64,20 @@
       "ready": true
     },
     "USB VVF": {
-      "errors": 1,
-      "items": {},
+      "errors": 0,
+      "items": {
+        "6e8ae22b82a9285a65128795423468edb634d7012973678956dbb7fe5bba6b75": "c26d91c3fa47615a642372183fe78e0d018f00b8291ca335067abdce3d9043e4",
+        "837df9c4fbdc70cdf163324d404dd2bfdc285c82eccb43ba68bc62b3627bcc91": "c9c2ae56656495d9d5688aa07ddc906be780cf7d88a8d121281221f09d333f10",
+        "90b554bdf27bfd4febd56e28b6243b1a0897d0f46791a3699259089a93d7be12": "b1a1aa3ea79e462f564ffb84267c04220ec34195d173cc19eabd9009f686df32",
+        "be17039cbf338e8cf762e5af5702089f7229620b3369502f04e95cf759a01c55": "4d69a785ad6e72c306f50255eed1fdc032f30441242ec77da06f78119429cdce",
+        "e3f055c29b6c64d6adaa75d72a17291d41cbc17a580359221284d2484de66786": "79a14d7b855c2190ae58d1bec4c0e95e84d549b2a3fe3c4f8c6931368e8b6e61",
+        "f78ddbc2b0ee1cda5160375ddf4516c1658ebaea1c1ef3618e37c43123fd7053": "bcf3a014e2ffa99e0d75997ab3b176540408fbc0a59a3a5b605617e076aa5493"
+      },
       "page": null,
       "ready": true
     },
     "VVF": {
-      "errors": 65,
+      "errors": 66,
       "items": {},
       "page": null,
       "ready": false
