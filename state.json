@@ -64,13 +64,13 @@
       "ready": true
     },
     "USB VVF": {
-      "errors": 0,
+      "errors": 1,
       "items": {},
       "page": null,
       "ready": true
     },
     "VVF": {
-      "errors": 64,
+      "errors": 65,
       "items": {},
       "page": null,
       "ready": false
