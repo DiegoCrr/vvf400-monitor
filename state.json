@@ -77,7 +77,7 @@
       "ready": true
     },
     "VVF": {
-      "errors": 86,
+      "errors": 87,
       "items": {},
       "page": null,
       "ready": false
@@ -118,5 +118,5 @@
     }
   },
   "started": true,
-  "week": "2026-W52"
+  "week": "2026-W53"
 }
